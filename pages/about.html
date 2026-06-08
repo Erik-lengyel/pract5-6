@@ -4,39 +4,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Про мене - Мій сайт</title>
+    
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="../index.html">Головна</a> |
-            <a href="about.html">Про мене</a> |
-            <a href="contact.html">Контакти</a>
-        </nav>
+    <header class="site-header">
+        <div class="container">
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="../index.html">Головна</a></li>
+                    <li><a href="about.html" class="active">Про мене</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <main class="container">
         <h1>Про мене</h1>
-        <p>Я студент, який вивчає розробку веб-сайтів. Нижче представлені приклади медіа-файлів на сторінці.</p>
+        <p>Я студент, який вивчає розробку вебсайтів. Нижче представлені приклади медіафайлів на сторінці.</p>
 
-        <h2>Моє відео</h2>
-        <video controls width="480">
-            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
-            <p>Ваш браузер не підтримує HTML-відео. 
-               <a href="https://www.w3schools.com/html/mov_bbb.mp4">Завантажити відео</a>.
-            </p>
-        </video>
+        <div class="media-section">
+            <section class="card media-item">
+                <h2>Моє відео</h2>
+                <figure>
+                    <video controls>
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                        <p>Ваш браузер не підтримує HTML-відео. <a href="https://www.w3schools.com/html/mov_bbb.mp4">Завантажити відео</a>.</p>
+                    </video>
+                    <figcaption>Приклад адаптивного відео</figcaption>
+                </figure>
+            </section>
 
-        <h2>Улюблений аудіотрек</h2>
-        <audio controls>
-            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
-            <p>Ваш браузер не підтримує аудіо. 
-               <a href="https://www.w3schools.com/html/horse.mp3">Завантажити аудіо</a>.
-            </p>
-        </audio>
+            <section class="card media-item">
+                <h2>Улюблений аудіотрек</h2>
+                <audio controls>
+                    <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                    <p>Ваш браузер не підтримує аудіо. <a href="https://www.w3schools.com/html/horse.mp3">Завантажити аудіо</a>.</p>
+                </audio>
+            </section>
+        </div>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Твоє Ім'я</p>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Erik Lengyel </p>
+        </div>
     </footer>
 </body>
 </html>

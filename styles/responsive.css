@@ -1,0 +1,39 @@
+/* --- АДАПТАЦІЯ ПІД МОБІЛЬНІ ПРИСТРОЇ ТА ПЛАНШЕТИ --- */
+
+@media (max-width: 768px) {
+    /* Меню стає вертикальним */
+    .nav-list {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .nav-list a {
+        display: block;
+    }
+
+    /* Блоки з медіа стають один під одним */
+    .media-section {
+        flex-direction: column;
+    }
+
+    /* Зменшуємо шрифти для телефонів */
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    /* Зменшуємо відступи в картках */
+    .card {
+        padding: 15px;
+    }
+
+    /* Адаптивна ширина контейнера */
+    .container {
+        width: min(100% - 20px, 1100px);
+    }
+}
